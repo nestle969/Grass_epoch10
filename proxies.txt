@@ -1,0 +1,4 @@
+# Isi daftar proxy di sini, 1 baris 1 proxy
+# Contoh:
+# http://user:pass@ip:port
+# socks5://127.0.0.1:1080
